@@ -1,0 +1,8 @@
+{
+  "modality": "eeg",
+  "n_subjects": 10,
+  "n_recordings": 10,
+  "recording_hours": 2.475,
+  "qc_passed": true,
+  "failures": []
+}
