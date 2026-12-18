@@ -1,9 +1,33 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG/fMRI data recorded during T/A neurofeedback experiment",
+  "description": "Single-channel (Pz) EEG recorded from 10 participants during a neurofeedback task, converted to BIDS in BrainVision format at 250 Hz. The recordings come from an original study that combined EEG and fMRI to train self-regulation of a theta/alpha (T/A) EEG measure. This BIDS release contains only the Pz EEG and omits the fMRI data.",
+  "methods_description": "Pz EEG was recorded during a neurofeedback task and converted to BIDS BrainVision format at 250 Hz. The original study acquired simultaneous fMRI, which is not included in this release. Ethics approval was granted by the Tel Aviv Sourasky Medical Center IRB, with written informed consent.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "meir-hasson, yehudit": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "fMRI-inspired EEG"
+    },
+    {
+      "term": "self-regulation training"
+    },
+    {
+      "term": "theta/alpha"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/TG4UKF",
@@ -19,16 +43,18 @@
       "identifier": "https://nemar.org/dataset/nm001404",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0154968",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG/fMRI data recorded during T/A neurofeedback experiment",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "8.50 MB (11 files)"
   ],
@@ -39,28 +65,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Simultaneous EEG and fMRI recordings from 10 participants performing a neurofeedback task (T/A neurofeedback). The EEG was reduced to a single channel (Pz), converted to BIDS BrainVision format and sampled at 250 Hz. The data are a BIDS conversion of a publicly released Harvard Dataverse deposit.",
-  "methods_description": "Single-channel EEG (Pz) recorded at 250 Hz during fMRI acquisition while participants performed a neurofeedback task. Data were converted to BIDS using the BrainVision format.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "fMRI"
-    },
-    {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
-    },
-    {
-      "term": "simultaneous EEG-fMRI"
-    },
-    {
-      "term": "Pz"
-    }
-  ],
-  "source_hash": "9e697bb4b8f6c1ef7ad0bb9252ba12477b02e50d839ae2e8fcf819d251cbb1d9"
+  "source_hash": "3ca148b55a73736640d3db27155874393bbe946d55fa4cacdbf15b2240335b4e"
 }
