@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG/fMRI data recorded during T/A neurofeedback experiment",
-  "description": "Single-channel (Pz) EEG recorded from 10 participants during a neurofeedback task, converted to BIDS in BrainVision format at 250 Hz. The recordings come from an original study that combined EEG and fMRI to train self-regulation of a theta/alpha (T/A) EEG measure. This BIDS release contains only the Pz EEG and omits the fMRI data.",
-  "methods_description": "Pz EEG was recorded during a neurofeedback task and converted to BIDS BrainVision format at 250 Hz. The original study acquired simultaneous fMRI, which is not included in this release. Ethics approval was granted by the Tel Aviv Sourasky Medical Center IRB, with written informed consent.",
+  "description": "Single-channel (Pz) EEG recorded during a theta/alpha (T/A) neurofeedback experiment in 10 participants, converted to BIDS in BrainVision format at 250 Hz. The original study acquired simultaneous EEG and fMRI to develop an fMRI-inspired EEG model for self-regulation training. This BIDS release contains only the Pz EEG and omits the fMRI data.",
+  "methods_description": "EEG was recorded during a neurofeedback task in the original study, which also acquired simultaneous fMRI. This release contains only the Pz channel, converted to BIDS BrainVision format at 250 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
     },
     {
-      "term": "fMRI-inspired EEG"
+      "term": "fMRI"
     },
     {
-      "term": "self-regulation training"
+      "term": "theta/alpha training"
     },
     {
-      "term": "theta/alpha"
+      "term": "self-regulation"
     }
   ],
   "related_identifiers": [
@@ -68,5 +68,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3ca148b55a73736640d3db27155874393bbe946d55fa4cacdbf15b2240335b4e"
+  "source_hash": "1466ba3e6ce1bf2a5d04dcc1a44150b92899f340e90f674aa297edd84edf7053"
 }
