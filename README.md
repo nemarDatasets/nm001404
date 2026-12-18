@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001404-blue)](https://doi.org/10.82901/nemar.nm001404)
+
 # EEG/fMRI data recorded during T/A neurofeedback experiment
 
 EEG and fMRI during neurofeedback, single channel Pz converted to BIDS BrainVision at 250.0 Hz.
