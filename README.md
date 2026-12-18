@@ -6,3 +6,9 @@ EEG and fMRI during neurofeedback, single channel Pz converted to BIDS BrainVisi
 - **License:** CC0-1.0
 - **Subjects:** 10
 - **Task:** neurofeedback
+
+## Modality Scope and Ethics
+
+This BIDS release includes **Pz EEG only** and does not include the fMRI acquired in the original study (`doi:10.1371/journal.pone.0154968`).
+
+Ethics approval: Tel Aviv Sourasky Medical Center IRB approval and written informed consent (`https://doi.org/10.1371/journal.pone.0154968`).

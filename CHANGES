@@ -1,2 +1,3 @@
-1.0.0 2026-12-15
+1.0.0 2026-12-18
   - Initial BIDS conversion from https://doi.org/10.7910/DVN/TG4UKF
+  - Clarified Pz EEG-only scope (fMRI omitted) and updated EthicsApprovals to Tel Aviv Sourasky Medical Center IRB approval.
